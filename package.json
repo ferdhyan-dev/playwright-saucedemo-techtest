@@ -1,0 +1,22 @@
+{
+  "name": "techtest-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+
+            "test": "playwright test",
+            "test:coba": "playwright test tests/coba.spec.ts",
+            "test:coba:headed": "playwright test tests/coba.spec.ts --headed",
+            "test:coba:slow": "playwright test tests/coba.spec.ts --headed --slow-mo=500",
+            "report": "playwright show-report"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
